@@ -23818,5 +23818,40 @@
     "parsedTitle": "Snoopy presenta: 12 días de Snoopy",
     "parsedYear": "2026",
     "releaseDate": "2026-11-12"
+  },
+  {
+    "title": "Madden",
+    "originalTitle": "Madden",
+    "year": "2026",
+    "overview": "Inspirada en la vida del aclamado ícono, Madden presenta la trayectoria de John Madden, de ganar el Super Bowl con Al Davis y los Raiders a ser una voz reconocida en el fútbol americano y crear el videojuego Madden NFL. Celebra a una mente brillante, cuyo espíritu y personalidad únicos, junto con el ímpetu de su esposa y su contagioso amor por la gente, trascendieron el mundo del deporte.",
+    "originalOverview": "Inspirada en la vida del aclamado ícono, Madden presenta la trayectoria de John Madden, de ganar el Super Bowl con Al Davis y los Raiders a ser una voz reconocida en el fútbol americano y crear el videojuego Madden NFL. Celebra a una mente brillante, cuyo espíritu y personalidad únicos, junto con el ímpetu de su esposa y su contagioso amor por la gente, trascendieron el mundo del deporte.",
+    "poster": "img/posters/1131943.jpg",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Comedia"
+    ],
+    "tmdbId": 1131943,
+    "runtime": 112,
+    "parsedTitle": "Madden",
+    "parsedYear": "2026",
+    "releaseDate": "2026-11-18"
+  },
+  {
+    "title": "Street Fighter",
+    "originalTitle": "Street Fighter",
+    "year": "2026",
+    "overview": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros.",
+    "originalOverview": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros.",
+    "poster": "img/posters/1153576.jpg",
+    "genres": [
+      "Acción",
+      "Fantasía"
+    ],
+    "tmdbId": 1153576,
+    "runtime": 120,
+    "parsedTitle": "Street Fighter",
+    "parsedYear": "2026",
+    "releaseDate": "2026-10-13"
   }
 ]
