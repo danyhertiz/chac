@@ -23853,5 +23853,23 @@
     "parsedTitle": "Street Fighter",
     "parsedYear": "2026",
     "releaseDate": "2026-10-13"
+  },
+  {
+    "title": "Jasón y los Argonautas",
+    "originalTitle": "Jason and the Argonauts",
+    "year": "1963",
+    "overview": "Jasón ha profetizado dejar el trono a Tesalia. Pero Pelias le dice que viaje a Colchis y él sigue su consejo, navegando durante muchos días con los Argonautas hasta Grecia. Pero en su viaje se enfrentará con gigantes de bronce y toda serie de monstruos, aunque ellos tenían la protección de Hera, reina de los dioses.",
+    "originalOverview": "Jasón ha profetizado dejar el trono a Tesalia. Pero Pelias le dice que viaje a Colchis y él sigue su consejo, navegando durante muchos días con los Argonautas hasta Grecia. Pero en su viaje se enfrentará con gigantes de bronce y toda serie de monstruos, aunque ellos tenían la protección de Hera, reina de los dioses.",
+    "poster": "img/posters/11533.jpg",
+    "genres": [
+      "Aventura",
+      "Familia",
+      "Fantasía"
+    ],
+    "tmdbId": 11533,
+    "runtime": 104,
+    "parsedTitle": "Jasón y los Argonautas",
+    "parsedYear": "1963",
+    "releaseDate": "1963-06-13"
   }
 ]
