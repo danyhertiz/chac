@@ -23801,5 +23801,75 @@
     "parsedTitle": "Street Fighter: La última batalla",
     "parsedYear": "1994",
     "releaseDate": "1994-12-23"
+  },
+  {
+    "title": "Snoopy presenta: 12 días de Snoopy",
+    "originalTitle": "Snoopy Presents: 12 Days of Snoopy",
+    "year": "2026",
+    "overview": "Ansioso por salir de la lista negra de Santa, Snoopy se esfuerza por ser el beagle más amable del pueblo.",
+    "originalOverview": "Ansioso por salir de la lista negra de Santa, Snoopy se esfuerza por ser el beagle más amable del pueblo.",
+    "poster": "img/posters/1780407.jpg",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "tmdbId": 1780407,
+    "runtime": 33,
+    "parsedTitle": "Snoopy presenta: 12 días de Snoopy",
+    "parsedYear": "2026",
+    "releaseDate": "2026-11-12"
+  },
+  {
+    "title": "Madden",
+    "originalTitle": "Madden",
+    "year": "2026",
+    "overview": "Inspirada en la vida del aclamado ícono, Madden presenta la trayectoria de John Madden, de ganar el Super Bowl con Al Davis y los Raiders a ser una voz reconocida en el fútbol americano y crear el videojuego Madden NFL. Celebra a una mente brillante, cuyo espíritu y personalidad únicos, junto con el ímpetu de su esposa y su contagioso amor por la gente, trascendieron el mundo del deporte.",
+    "originalOverview": "Inspirada en la vida del aclamado ícono, Madden presenta la trayectoria de John Madden, de ganar el Super Bowl con Al Davis y los Raiders a ser una voz reconocida en el fútbol americano y crear el videojuego Madden NFL. Celebra a una mente brillante, cuyo espíritu y personalidad únicos, junto con el ímpetu de su esposa y su contagioso amor por la gente, trascendieron el mundo del deporte.",
+    "poster": "img/posters/1131943.jpg",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Comedia"
+    ],
+    "tmdbId": 1131943,
+    "runtime": 112,
+    "parsedTitle": "Madden",
+    "parsedYear": "2026",
+    "releaseDate": "2026-11-18"
+  },
+  {
+    "title": "Street Fighter",
+    "originalTitle": "Street Fighter",
+    "year": "2026",
+    "overview": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros.",
+    "originalOverview": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros.",
+    "poster": "img/posters/1153576.jpg",
+    "genres": [
+      "Acción",
+      "Fantasía"
+    ],
+    "tmdbId": 1153576,
+    "runtime": 120,
+    "parsedTitle": "Street Fighter",
+    "parsedYear": "2026",
+    "releaseDate": "2026-10-13"
+  },
+  {
+    "title": "Jasón y los Argonautas",
+    "originalTitle": "Jason and the Argonauts",
+    "year": "1963",
+    "overview": "Jasón ha profetizado dejar el trono a Tesalia. Pero Pelias le dice que viaje a Colchis y él sigue su consejo, navegando durante muchos días con los Argonautas hasta Grecia. Pero en su viaje se enfrentará con gigantes de bronce y toda serie de monstruos, aunque ellos tenían la protección de Hera, reina de los dioses.",
+    "originalOverview": "Jasón ha profetizado dejar el trono a Tesalia. Pero Pelias le dice que viaje a Colchis y él sigue su consejo, navegando durante muchos días con los Argonautas hasta Grecia. Pero en su viaje se enfrentará con gigantes de bronce y toda serie de monstruos, aunque ellos tenían la protección de Hera, reina de los dioses.",
+    "poster": "img/posters/11533.jpg",
+    "genres": [
+      "Aventura",
+      "Familia",
+      "Fantasía"
+    ],
+    "tmdbId": 11533,
+    "runtime": 104,
+    "parsedTitle": "Jasón y los Argonautas",
+    "parsedYear": "1963",
+    "releaseDate": "1963-06-13"
   }
 ]

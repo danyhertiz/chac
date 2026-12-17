@@ -23871,5 +23871,22 @@
     "parsedTitle": "Jasón y los Argonautas",
     "parsedYear": "1963",
     "releaseDate": "1963-06-13"
+  },
+  {
+    "title": "Yo soy Rocky",
+    "originalTitle": "I Play Rocky",
+    "year": "2026",
+    "overview": "Un actor desconocido, sin dinero ni contactos, tenía una sola convicción: no solo escribiría Rocky, sino que él sería Rocky Balboa. Rechazado una y otra vez por los estudios, Sylvester Stallone lo apostó todo por sí mismo y se negó a ceder el papel, incluso cuando le ofrecieron una fortuna por hacerlo.",
+    "originalOverview": "Un actor desconocido, sin dinero ni contactos, tenía una sola convicción: no solo escribiría Rocky, sino que él sería Rocky Balboa. Rechazado una y otra vez por los estudios, Sylvester Stallone lo apostó todo por sí mismo y se negó a ceder el papel, incluso cuando le ofrecieron una fortuna por hacerlo.",
+    "poster": "img/posters/1286656.jpg",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "tmdbId": 1286656,
+    "runtime": 128,
+    "parsedTitle": "Yo soy Rocky",
+    "parsedYear": "2026",
+    "releaseDate": "2026-11-06"
   }
 ]
